@@ -1,0 +1,23 @@
+Куда: Timeweb → Файловый менеджер → Home → sportik → public_html
+
+1. Загрузи сюда ВСЕ файлы из этой папки sportik-deploy:
+   index.html
+   manifest.webmanifest
+   sw.js
+   icon-192.png
+   icon-512.png
+
+2. Файл index.htm (заглушка Timeweb, 38 КБ) — удали, чтобы не мешал.
+   Папку cgi-bin не трогай.
+
+3. Если снова Forbidden: выдели index.html → права (chmod) 644.
+   Папка public_html — права 755.
+
+4. Открой в браузере: https://cj230914.tw1.ru
+   Должен открыться СпортИк.
+
+5. На телефоне (после того как сайт открылся):
+   Android Chrome — меню → Установить приложение / На экран Домой.
+   iPhone Safari — Поделиться → На экран «Домой».
+
+Новости с компьютера (localhost) на этом адресе пока могут быть пустыми — это следующий шаг с базой Timeweb.

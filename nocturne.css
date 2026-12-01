@@ -1,0 +1,907 @@
+/* Nocturne · Ателье — съёмный слой. Чтобы вернуть старый вид, удали этот файл и ссылку в index.html. */
+
+html.nocturne-atelier {
+    color-scheme: dark;
+    --n-bg: #16141a;
+    --n-bg2: #141218;
+    --n-surf: #1c1922;
+    --n-card: #211c28;
+    --n-ink: #efe8dc;
+    --n-mute: #d4c8b8;
+    --n-faint: #8d8276;
+    --n-accent: #e0a070;
+    --n-accent-ink: #1c1410;
+    --n-line: rgba(224, 160, 112, 0.2);
+    --n-font: "Manrope", ui-sans-serif, system-ui, sans-serif;
+    --n-display: "Cormorant Garamond", Georgia, serif;
+}
+
+html.nocturne-atelier body,
+html.nocturne-atelier .bg-\[\#0f172a\],
+html.nocturne-atelier .bg-\[\#0a0f1c\],
+html.nocturne-atelier .bg-\[\#111827\],
+html.nocturne-atelier .bg-\[\#0b1220\],
+html.nocturne-atelier .bg-\[\#0b1220\]\/95,
+html.nocturne-atelier .bg-\[\#070b14\],
+html.nocturne-atelier .bg-\[\#07060f\],
+html.nocturne-atelier main,
+html.nocturne-atelier #sidebar,
+html.nocturne-atelier header.lg\:hidden {
+    background-color: var(--n-bg2) !important;
+    color: var(--n-ink);
+    font-family: var(--n-font);
+}
+
+html.nocturne-atelier .view-section,
+html.nocturne-atelier #news-modal-content.bg-\[\#0a0f1c\] {
+    background-color: var(--n-bg) !important;
+}
+
+html.nocturne-atelier body {
+    background:
+        radial-gradient(80% 45% at 80% -8%, rgba(224, 160, 112, 0.16), transparent 52%),
+        radial-gradient(60% 40% at 0% 100%, rgba(90, 60, 110, 0.14), transparent 50%),
+        var(--n-bg) !important;
+}
+
+html.nocturne-atelier h1,
+html.nocturne-atelier h2,
+html.nocturne-atelier h3,
+html.nocturne-atelier h4 {
+    font-family: var(--n-display);
+    font-style: italic;
+    font-weight: 500;
+    letter-spacing: 0;
+}
+
+html.nocturne-atelier .text-white { color: var(--n-ink) !important; }
+html.nocturne-atelier .text-slate-100,
+html.nocturne-atelier .text-slate-200,
+html.nocturne-atelier .text-slate-300 { color: var(--n-mute) !important; }
+html.nocturne-atelier .text-slate-400,
+html.nocturne-atelier .text-slate-500 { color: var(--n-faint) !important; }
+
+html.nocturne-atelier .text-blue-500,
+html.nocturne-atelier .text-blue-400,
+html.nocturne-atelier .text-blue-400\/90,
+html.nocturne-atelier .text-blue-300 {
+    color: var(--n-accent) !important;
+}
+
+html.nocturne-atelier .bg-blue-600,
+html.nocturne-atelier .bg-blue-600\/90,
+html.nocturne-atelier .hover\:bg-blue-500:hover,
+html.nocturne-atelier .filter-btn.bg-blue-600,
+html.nocturne-atelier .bg-blue-900\/40 {
+    background-color: var(--n-accent) !important;
+    color: var(--n-accent-ink) !important;
+}
+
+html.nocturne-atelier .border-slate-800,
+html.nocturne-atelier .border-slate-700,
+html.nocturne-atelier .border-slate-700\/50,
+html.nocturne-atelier .border-slate-700\/60,
+html.nocturne-atelier .border-slate-600,
+html.nocturne-atelier .border-indigo-500\/30,
+html.nocturne-atelier .border-blue-500\/30,
+html.nocturne-atelier .border-blue-400\/30 {
+    border-color: var(--n-line) !important;
+}
+
+html.nocturne-atelier .bg-slate-950,
+html.nocturne-atelier .bg-slate-900,
+html.nocturne-atelier .bg-slate-900\/50,
+html.nocturne-atelier .bg-slate-900\/70,
+html.nocturne-atelier .bg-slate-900\/60,
+html.nocturne-atelier .bg-slate-900\/30 {
+    background-color: var(--n-surf) !important;
+}
+
+html.nocturne-atelier .bg-slate-800,
+html.nocturne-atelier .bg-slate-800\/50,
+html.nocturne-atelier .bg-slate-800\/40,
+html.nocturne-atelier .bg-slate-800\/30,
+html.nocturne-atelier .bg-slate-800\/20,
+html.nocturne-atelier .bg-slate-800\/60 {
+    background-color: color-mix(in srgb, var(--n-card) 88%, transparent) !important;
+}
+
+html.nocturne-atelier .h-px.bg-slate-800 { background-color: var(--n-line) !important; }
+
+html.nocturne-atelier .from-\[\#0a0f1c\] {
+    --tw-gradient-from: var(--n-bg) var(--tw-gradient-from-position) !important;
+    --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to) !important;
+}
+html.nocturne-atelier .from-\[\#0f172a\],
+html.nocturne-atelier .from-\[\#111827\] {
+    --tw-gradient-from: var(--n-surf) var(--tw-gradient-from-position) !important;
+    --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to) !important;
+}
+html.nocturne-atelier .from-\[\#1e1b4b\] {
+    --tw-gradient-from: color-mix(in srgb, var(--n-accent) 22%, var(--n-surf)) !important;
+    --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to) !important;
+}
+html.nocturne-atelier .to-\[\#0f172a\],
+html.nocturne-atelier .to-\[\#0a0f1c\] {
+    --tw-gradient-to: var(--n-bg) var(--tw-gradient-to-position) !important;
+}
+html.nocturne-atelier .via-\[\#0a0f1c\]\/40,
+html.nocturne-atelier .via-\[\#0a0f1c\]\/60,
+html.nocturne-atelier .via-\[\#0f172a\]\/50,
+html.nocturne-atelier .via-\[\#0f172a\]\/60,
+html.nocturne-atelier .via-\[\#0f172a\]\/75 {
+    --tw-gradient-stops: var(--tw-gradient-from), color-mix(in srgb, var(--n-bg) 65%, transparent), var(--tw-gradient-to) !important;
+}
+
+html.nocturne-atelier .rounded-\[2rem\],
+html.nocturne-atelier .rounded-3xl,
+html.nocturne-atelier .rounded-t-3xl,
+html.nocturne-atelier .sm\:rounded-3xl { border-radius: 1.75rem !important; }
+html.nocturne-atelier .rounded-2xl { border-radius: 1.35rem !important; }
+html.nocturne-atelier .rounded-xl { border-radius: 1rem !important; }
+
+html.nocturne-atelier .custom-scrollbar::-webkit-scrollbar-thumb {
+    background-color: color-mix(in srgb, var(--n-accent) 40%, var(--n-card));
+}
+
+html.nocturne-atelier header.lg\:hidden {
+    background: var(--n-surf) !important;
+    border-bottom-color: var(--n-line) !important;
+}
+html.nocturne-atelier header .text-xl,
+html.nocturne-atelier #sidebar .text-2xl {
+    font-family: var(--n-display);
+    font-style: italic;
+    font-weight: 500;
+}
+html.nocturne-atelier header .text-blue-500,
+html.nocturne-atelier #sidebar .text-2xl span,
+html.nocturne-atelier #view-home h1 span {
+    color: var(--n-accent) !important;
+}
+
+html.nocturne-atelier main > a.lg\:hidden {
+    background: transparent !important;
+    border-bottom: 0 !important;
+    color: var(--n-faint);
+    padding-top: 0;
+}
+
+html.nocturne-atelier body::after {
+    content: "";
+    pointer-events: none;
+    position: fixed;
+    inset: 0;
+    z-index: 70;
+    opacity: 0.045;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* герой — картина в раме */
+html.nocturne-atelier .atelier-hero {
+    width: auto !important;
+    margin: 4px 14px 0;
+    height: 268px !important;
+    border-radius: 28px;
+    overflow: hidden;
+    box-shadow: 0 18px 40px rgba(0,0,0,.28);
+}
+@media (min-width: 640px) {
+    html.nocturne-atelier .atelier-hero { height: 340px !important; margin: 8px 24px 0; }
+}
+@media (min-width: 1024px) {
+    html.nocturne-atelier .atelier-hero { height: 440px !important; }
+}
+html.nocturne-atelier .atelier-hero img {
+    mix-blend-mode: normal !important;
+    opacity: 0.82 !important;
+    filter: saturate(0.92) contrast(1.04);
+}
+html.nocturne-atelier .atelier-hero .flex.flex-col {
+    justify-content: flex-end !important;
+    align-items: flex-start !important;
+    text-align: left !important;
+    padding: 22px 20px !important;
+}
+html.nocturne-atelier .atelier-hero h1,
+html.nocturne-atelier #view-home .atelier-hero h1 {
+    font-size: 2.75rem !important;
+    font-weight: 500 !important;
+    letter-spacing: 0 !important;
+    text-transform: none;
+    line-height: 0.95;
+}
+html.nocturne-atelier .atelier-quote {
+    margin: 14px 22px 6px;
+    font-family: var(--n-display);
+    font-style: italic;
+    font-size: 1.15rem;
+    line-height: 1.35;
+    color: var(--n-mute);
+    position: relative;
+    z-index: 2;
+}
+html.nocturne-atelier .atelier-quote::before {
+    content: "";
+    display: block;
+    width: 36px;
+    height: 1px;
+    background: var(--n-accent);
+    margin-bottom: 10px;
+    opacity: 0.85;
+}
+
+html.nocturne-atelier #view-home > .p-3,
+html.nocturne-atelier #view-home > div.p-3 {
+    margin-top: 0 !important;
+}
+
+/* разделы — фото в раме */
+html.nocturne-atelier .cat-hero {
+    width: auto !important;
+    margin: 8px 14px 10px;
+    height: 240px !important;
+    border-radius: 28px;
+    overflow: hidden;
+    box-shadow: 0 16px 36px rgba(0,0,0,.25);
+}
+@media (min-width: 640px) {
+    html.nocturne-atelier .cat-hero { height: 300px !important; margin: 8px 24px 12px; }
+}
+html.nocturne-atelier .cat-hero h1 {
+    text-transform: none !important;
+    font-weight: 500 !important;
+    letter-spacing: 0 !important;
+    font-size: 2.5rem !important;
+}
+html.nocturne-atelier .cat-hero button {
+    width: 40px; height: 40px;
+    border-radius: 50% !important;
+    background: rgba(28,25,34,.72) !important;
+    border: 1px solid var(--n-line);
+}
+
+/* новости: снимаем старый «ящик», делаем мозаику */
+html.nocturne-atelier .atelier-news {
+    background: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    overflow: visible !important;
+    border-radius: 0 !important;
+}
+html.nocturne-atelier .atelier-news > .absolute { display: none !important; }
+html.nocturne-atelier .atelier-news > .p-4,
+html.nocturne-atelier .atelier-news > .sm\:p-6 {
+    padding: 0 !important;
+}
+html.nocturne-atelier .atelier-hide-icon { display: none !important; }
+html.nocturne-atelier .atelier-news h2 {
+    font-family: var(--n-font) !important;
+    font-style: normal !important;
+    font-size: 10px !important;
+    letter-spacing: 0.18em !important;
+}
+html.nocturne-atelier .atelier-news h3 {
+    text-transform: none !important;
+    font-size: 2rem !important;
+    font-weight: 500 !important;
+}
+html.nocturne-atelier .atelier-mosaic {
+    gap: 8px !important;
+}
+html.nocturne-atelier #main-news-container > div {
+    min-height: 210px !important;
+    border-radius: 24px !important;
+    border: 1px solid var(--n-line) !important;
+    box-shadow: inset 0 1px 0 rgba(224,160,112,.15);
+}
+html.nocturne-atelier #main-news-container h4 {
+    font-family: var(--n-display);
+    font-style: italic;
+    font-weight: 500;
+    font-size: 1.35rem !important;
+    text-transform: none;
+}
+html.nocturne-atelier #sub-news-container {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px !important;
+}
+html.nocturne-atelier #sub-news-container > div {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    position: relative;
+    min-height: 132px;
+    padding: 0 !important;
+    border-radius: 22px !important;
+    overflow: hidden;
+    background: var(--n-card) !important;
+}
+html.nocturne-atelier #sub-news-container > div > div:first-child {
+    width: 100% !important;
+    height: 132px !important;
+    border-radius: 0 !important;
+    border: 0 !important;
+}
+html.nocturne-atelier #sub-news-container > div > div:last-child {
+    position: absolute;
+    left: 0; right: 0; bottom: 0;
+    padding: 10px;
+    background: linear-gradient(transparent, rgba(12,10,16,.82));
+}
+html.nocturne-atelier #sub-news-container > div > div:last-child > div:first-child { display: none; }
+html.nocturne-atelier #sub-news-container h5 {
+    color: #fff !important;
+    font-size: 12px !important;
+    font-weight: 600;
+    margin: 0 !important;
+}
+
+/* прячем квадратные иконки-заголовки */
+html.nocturne-atelier #view-home .w-10.h-10.flex.items-center.justify-center.border,
+html.nocturne-atelier .view-section .w-10.h-10.flex.items-center.justify-center.border.border-slate-700 {
+    display: none !important;
+}
+
+/* лента */
+html.nocturne-atelier #news-feed-container > * {
+    border-radius: 22px !important;
+    border: 1px solid var(--n-line) !important;
+    background: var(--n-card) !important;
+    overflow: hidden;
+}
+html.nocturne-atelier .sport-cat-btn.is-on {
+    background: var(--n-accent) !important;
+    color: var(--n-accent-ink) !important;
+    border-color: transparent !important;
+}
+html.nocturne-atelier .filter-btn {
+    border-radius: 999px !important;
+    padding-left: 14px !important;
+    padding-right: 14px !important;
+}
+html.nocturne-atelier .filter-btn.bg-blue-600 {
+    box-shadow: 0 0 16px rgba(224,160,112,.28);
+}
+
+/* карточки клубов / секций */
+html.nocturne-atelier .view-section section.relative.rounded-3xl,
+html.nocturne-atelier .view-section section.relative.overflow-hidden.group {
+    border-radius: 26px !important;
+    border: 1px solid var(--n-line) !important;
+    box-shadow: 0 16px 36px rgba(0,0,0,.22);
+}
+html.nocturne-atelier .view-section h3.text-xl,
+html.nocturne-atelier .view-section h2.text-xl {
+    text-transform: none !important;
+    font-weight: 500 !important;
+}
+
+/* табы разделов */
+html.nocturne-atelier .view-section .flex.gap-2.p-1\.5 {
+    background: var(--n-surf) !important;
+    border-radius: 999px !important;
+    border: 1px solid var(--n-line) !important;
+    padding: 4px !important;
+}
+html.nocturne-atelier .view-section .flex.gap-2.p-1\.5 > button {
+    border-radius: 999px !important;
+}
+
+/* сторис */
+html.nocturne-atelier #stories-container > div { width: 70px; }
+html.nocturne-atelier #stories-container img {
+    filter: saturate(0.9);
+}
+
+html.nocturne-atelier .uem-strip {
+    background: rgba(224, 160, 112, 0.08);
+    border: 1px solid var(--n-line);
+    border-radius: 18px;
+}
+
+/* боковое меню — бархатная панель */
+@media (max-width: 1023px) {
+    html.nocturne-atelier #sidebar {
+        top: 14px !important;
+        bottom: 14px !important;
+        left: 10px !important;
+        height: auto !important;
+        width: min(280px, 82vw) !important;
+        border-radius: 28px !important;
+        border: 1px solid var(--n-line) !important;
+        background: rgba(28, 25, 34, 0.96) !important;
+        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+        overflow: hidden;
+    }
+}
+html.nocturne-atelier #sidebar {
+    background:
+        radial-gradient(80% 40% at 0% 0%, rgba(224, 160, 112, 0.12), transparent 50%),
+        var(--n-surf) !important;
+    border-right-color: var(--n-line) !important;
+}
+html.nocturne-atelier .sidebar-link {
+    border-radius: 18px !important;
+    border-color: var(--n-line) !important;
+    overflow: hidden;
+    height: 58px;
+}
+html.nocturne-atelier .sidebar-link span {
+    text-transform: none !important;
+    letter-spacing: 0.02em;
+    font-weight: 700;
+}
+
+/* модалки */
+html.nocturne-atelier [id$="-modal"] > div.bg-\[\#0f172a\],
+html.nocturne-atelier [id$="-modal"] > .bg-\[\#0f172a\],
+html.nocturne-atelier .bg-slate-950 {
+    background: var(--n-surf) !important;
+    border-color: var(--n-line) !important;
+}
+
+html.nocturne-atelier .wash {
+    opacity: 0.38;
+    filter: blur(32px) saturate(0.65);
+}
+
+html.nocturne-atelier #sportik-notice {
+    background: var(--n-surf) !important;
+    border-color: var(--n-line) !important;
+    border-radius: 22px !important;
+}
+
+/* мини-игры — неон */
+html.nocturne-atelier #view-minigames,
+html.nocturne-atelier #view-minigame-up,
+html.nocturne-atelier #view-minigame-quiz,
+html.nocturne-atelier #view-minigame-volley,
+html.nocturne-atelier #view-minigame-hoop {
+    background:
+        radial-gradient(50% 40% at 0% 0%, rgba(34, 211, 238, 0.22), transparent 55%),
+        radial-gradient(50% 40% at 100% 0%, rgba(244, 114, 182, 0.26), transparent 55%),
+        #050308 !important;
+}
+html.nocturne-atelier #view-minigames h1,
+html.nocturne-atelier #view-minigame-up h1,
+html.nocturne-atelier #view-minigame-quiz h1 {
+    font-family: Syne, var(--n-display), sans-serif;
+    font-style: normal;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+html.nocturne-atelier #view-minigames .wash-a,
+html.nocturne-atelier #view-minigame-up .wash-a,
+html.nocturne-atelier #view-minigame-quiz .wash-a {
+    background: linear-gradient(175deg, transparent 12%, rgba(244, 114, 182, 0.42) 40%, rgba(34, 211, 238, 0.22) 58%, transparent 80%) !important;
+    opacity: 0.9;
+}
+html.nocturne-atelier #view-minigames .rounded-3xl,
+html.nocturne-atelier #view-minigames .rounded-2xl,
+html.nocturne-atelier #mg-up-stage {
+    box-shadow: 0 0 28px rgba(244, 114, 182, 0.22);
+}
+html.nocturne-atelier #view-minigames .cat-hero,
+html.nocturne-atelier #view-minigames > .relative.w-full {
+    margin: 8px 14px;
+    border-radius: 24px;
+    box-shadow: 0 0 32px rgba(244,114,182,.25);
+}
+
+html.nocturne-atelier input,
+html.nocturne-atelier textarea {
+    color: var(--n-ink) !important;
+}
+html.nocturne-atelier .bg-blue-600 .text-white,
+html.nocturne-atelier button.bg-blue-600 {
+    color: var(--n-accent-ink) !important;
+}
+
+html.preview-skip-onboard #onboarding-screen,
+html.preview-skip-onboard #pwa-install-bar,
+html.preview-skip-onboard #uem-ad-toast,
+html.preview-skip-onboard #sportik-notice { display: none !important; }
+html.nocturne-atelier #onboarding-screen {
+    background: #141218 !important;
+}
+html.nocturne-atelier #onboarding-next-btn {
+    background: var(--n-accent) !important;
+    color: var(--n-accent-ink) !important;
+    box-shadow: 0 0 24px rgba(224, 160, 112, 0.35) !important;
+}
+
+/* ============================================================
+   Ателье · второй слой: журнал, а не перекрас
+   ============================================================ */
+
+html.nocturne-atelier body::after {
+    opacity: 0.07;
+}
+
+html.nocturne-atelier header.atelier-mast,
+html.nocturne-atelier header.lg\:hidden.atelier-mast {
+    background:
+        linear-gradient(180deg, rgba(224,160,112,.08), transparent 70%),
+        var(--n-surf) !important;
+    border-bottom: 0 !important;
+    padding-top: calc(10px + env(safe-area-inset-top, 0px)) !important;
+    padding-bottom: 14px !important;
+    box-shadow: inset 0 -1px 0 var(--n-line);
+}
+html.nocturne-atelier .atelier-wordmark .text-xl {
+    font-size: 1.7rem !important;
+    font-weight: 500 !important;
+    letter-spacing: 0.01em;
+}
+html.nocturne-atelier .atelier-kicker {
+    display: block;
+    font-family: var(--n-font);
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+    color: var(--n-accent);
+    margin-bottom: 5px;
+}
+html.nocturne-atelier .atelier-iconbtn {
+    width: 38px;
+    height: 38px;
+    border-radius: 50% !important;
+    border: 1px solid var(--n-line);
+    background: rgba(28, 25, 34, 0.55);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 !important;
+}
+
+html.nocturne-atelier .atelier-sponsor,
+html.nocturne-atelier main > a.atelier-sponsor {
+    margin: 0 18px 2px !important;
+    padding: 8px 4px !important;
+    background: transparent !important;
+    border: 0 !important;
+    border-bottom: 1px solid var(--n-line) !important;
+    color: var(--n-faint);
+}
+html.nocturne-atelier .atelier-sponsor span:first-child {
+    letter-spacing: 0.28em !important;
+    font-size: 8px !important;
+}
+
+/* картина: внешняя рама + внутренний паспарту */
+html.nocturne-atelier .atelier-hero {
+    margin: 12px 22px 0 !important;
+    height: 292px !important;
+    border-radius: 26px !important;
+    outline: 1px solid color-mix(in srgb, var(--n-accent) 50%, transparent);
+    outline-offset: 6px;
+    box-shadow: 0 22px 48px rgba(0,0,0,.38);
+}
+html.nocturne-atelier .atelier-hero::after {
+    content: "";
+    position: absolute;
+    inset: 11px;
+    border: 1px solid rgba(224,160,112,.32);
+    border-radius: 18px;
+    pointer-events: none;
+    z-index: 6;
+    box-shadow:
+        inset 18px 0 0 -17px var(--n-accent),
+        inset -18px 0 0 -17px var(--n-accent),
+        inset 0 18px 0 -17px var(--n-accent),
+        inset 0 -18px 0 -17px var(--n-accent);
+}
+html.nocturne-atelier .atelier-plate-kicker {
+    position: absolute;
+    top: 22px;
+    left: 22px;
+    z-index: 8;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--n-accent);
+}
+html.nocturne-atelier .atelier-quote {
+    margin: -28px 34px 8px !important;
+    padding: 14px 16px 13px;
+    background: var(--n-surf);
+    border: 1px solid var(--n-line);
+    border-radius: 16px;
+    box-shadow: 0 14px 32px rgba(0,0,0,.32);
+    font-size: 1.22rem;
+    z-index: 8;
+}
+html.nocturne-atelier .atelier-quote::before {
+    width: 28px;
+    margin-bottom: 8px;
+}
+
+html.nocturne-atelier .atelier-home-body {
+    margin-top: 10px !important;
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+}
+
+/* сторис — портреты в галерее, не кружки Instagram */
+html.nocturne-atelier .atelier-stories {
+    padding-top: 6px;
+}
+html.nocturne-atelier #stories-container {
+    gap: 14px !important;
+    padding: 8px 6px 16px !important;
+}
+html.nocturne-atelier #stories-container > div {
+    width: 86px !important;
+}
+html.nocturne-atelier #stories-container > div > div.relative {
+    width: 86px !important;
+    height: 118px !important;
+    border-radius: 22px !important;
+    overflow: visible !important;
+    background: var(--n-card);
+    box-shadow: 0 12px 26px rgba(0,0,0,.3);
+    outline: 1px solid var(--n-line);
+    outline-offset: 3px;
+}
+html.nocturne-atelier #stories-container .rounded-full {
+    border-radius: 20px !important;
+}
+html.nocturne-atelier #stories-container .animate-\[spin_4s_linear_infinite\] {
+    animation: none !important;
+    display: none !important;
+}
+html.nocturne-atelier #stories-container > div > div.relative > .absolute.inset-0 {
+    background: none !important;
+    padding: 0 !important;
+    border-radius: 20px !important;
+    overflow: hidden;
+}
+html.nocturne-atelier #stories-container > div > div.relative > .absolute.inset-0 > div {
+    display: none !important;
+}
+html.nocturne-atelier #stories-container .inset-\[3px\] {
+    inset: 0 !important;
+    border-width: 0 !important;
+    border-radius: 20px !important;
+    overflow: hidden;
+}
+html.nocturne-atelier #stories-container img {
+    filter: saturate(0.88) contrast(1.06);
+}
+html.nocturne-atelier #stories-container span {
+    margin-top: 10px;
+    font-size: 9px !important;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--n-mute) !important;
+    font-weight: 600 !important;
+}
+
+/* новости: музейная подпись секции */
+html.nocturne-atelier .atelier-news h2 {
+    font-size: 9px !important;
+    letter-spacing: 0.26em !important;
+    color: var(--n-accent) !important;
+}
+html.nocturne-atelier .atelier-news h3 {
+    font-size: 2.35rem !important;
+    line-height: 0.95 !important;
+    font-style: italic;
+}
+html.nocturne-atelier .atelier-news h3::after {
+    content: "";
+    display: block;
+    width: 42px;
+    height: 1px;
+    background: var(--n-accent);
+    margin-top: 10px;
+    opacity: 0.8;
+}
+html.nocturne-atelier #main-news-container > div {
+    outline: 1px solid var(--n-line);
+    outline-offset: 4px;
+}
+html.nocturne-atelier #main-news-container span.bg-blue-600\/90,
+html.nocturne-atelier #main-news-container span.inline-block {
+    border-radius: 999px !important;
+    background: color-mix(in srgb, var(--n-accent) 88%, #1c1410) !important;
+    color: var(--n-accent-ink) !important;
+    font-size: 8px !important;
+    letter-spacing: 0.16em;
+}
+
+/* лента — обложки, не строки списка */
+html.nocturne-atelier .atelier-feed h2 {
+    font-family: var(--n-display) !important;
+    font-style: italic;
+    text-transform: none !important;
+    font-size: 1.85rem !important;
+    font-weight: 500 !important;
+    letter-spacing: 0 !important;
+}
+html.nocturne-atelier .atelier-feed .flex.items-center.p-1,
+html.nocturne-atelier .atelier-feed .flex.items-center.p-1.bg-slate-800\/50 {
+    background: transparent !important;
+    border: 0 !important;
+    gap: 8px;
+    padding: 0 !important;
+    border-radius: 0 !important;
+}
+html.nocturne-atelier #news-feed-container {
+    display: flex !important;
+    flex-direction: column;
+    gap: 16px !important;
+}
+html.nocturne-atelier #news-feed-container > div {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    padding: 0 !important;
+    gap: 0 !important;
+    overflow: hidden;
+    background: var(--n-card) !important;
+    border: 1px solid var(--n-line) !important;
+    border-radius: 24px !important;
+}
+html.nocturne-atelier #news-feed-container > div > div:first-child {
+    width: 100% !important;
+    height: 168px !important;
+    border-radius: 0 !important;
+}
+html.nocturne-atelier #news-feed-container > div > div:last-child {
+    padding: 14px 16px 16px;
+}
+html.nocturne-atelier #news-feed-container h4 {
+    font-family: var(--n-display);
+    font-style: italic;
+    font-weight: 500;
+    font-size: 1.32rem !important;
+    line-height: 1.2 !important;
+    text-transform: none;
+}
+
+/* разделы: рама + паспарту, заголовок как подпись к работе */
+html.nocturne-atelier .cat-hero {
+    margin: 12px 22px 14px !important;
+    height: 248px !important;
+    outline: 1px solid color-mix(in srgb, var(--n-accent) 42%, transparent);
+    outline-offset: 6px;
+}
+html.nocturne-atelier .cat-hero-mark {
+    background:
+        linear-gradient(to top, rgba(22,20,26,.92) 0%, rgba(22,20,26,.2) 46%, transparent 70%) !important;
+}
+html.nocturne-atelier .cat-hero h1 {
+    font-size: 2.7rem !important;
+    font-style: italic;
+}
+html.nocturne-atelier .cat-hero h1 + p {
+    font-family: var(--n-display);
+    font-style: italic;
+    color: var(--n-mute) !important;
+}
+
+html.nocturne-atelier .view-section section.relative.rounded-3xl,
+html.nocturne-atelier .view-section [id$="-featured"] > div {
+    outline: 1px solid var(--n-line);
+    outline-offset: 5px;
+    border-radius: 26px !important;
+}
+html.nocturne-atelier .view-section h2.text-3xl,
+html.nocturne-atelier .view-section h2.text-2xl,
+html.nocturne-atelier .view-section h2.text-5xl,
+html.nocturne-atelier .view-section h2.font-black {
+    font-family: var(--n-display) !important;
+    font-style: italic;
+    text-transform: none !important;
+    font-weight: 500 !important;
+    letter-spacing: 0 !important;
+}
+html.nocturne-atelier .view-section .h-\[120px\] {
+    height: 152px !important;
+}
+html.nocturne-atelier .view-section h4.font-bold.text-sm {
+    font-family: var(--n-display);
+    font-style: italic;
+    font-size: 1.12rem;
+    font-weight: 500;
+}
+html.nocturne-atelier .view-section span.px-3.py-1.bg-blue-600\/90,
+html.nocturne-atelier .view-section span.uppercase.rounded-md {
+    border-radius: 999px !important;
+    background: color-mix(in srgb, var(--n-accent) 86%, #1c1410) !important;
+    color: var(--n-accent-ink) !important;
+}
+
+/* команды — пластины, не мини-баннеры */
+html.nocturne-atelier .view-section .relative.h-\[110px\] {
+    height: 128px !important;
+    border-radius: 22px !important;
+    outline: 1px solid var(--n-line);
+    outline-offset: 3px;
+}
+html.nocturne-atelier .view-section .relative.h-\[110px\] span {
+    font-family: var(--n-display);
+    font-style: italic;
+    font-weight: 500;
+}
+
+/* турниры — строка каталога */
+html.nocturne-atelier .view-section .flex.items-center.justify-between.p-4 {
+    border-radius: 20px !important;
+    background: var(--n-card) !important;
+    border-color: var(--n-line) !important;
+}
+html.nocturne-atelier .view-section .flex.items-center.justify-between.p-4 h4 {
+    font-family: var(--n-display);
+    font-style: italic;
+    font-weight: 500;
+    font-size: 1.05rem;
+}
+
+html.nocturne-atelier #sidebar .p-4.sm\:p-6 [data-lucide="activity"],
+html.nocturne-atelier #sidebar i.w-8.h-8 {
+    display: none;
+}
+html.nocturne-atelier #sidebar .text-2xl {
+    font-size: 1.85rem !important;
+    font-weight: 500 !important;
+}
+html.nocturne-atelier #sidebar .text-xs.font-bold.uppercase {
+    font-family: var(--n-display);
+    font-style: italic;
+    text-transform: none !important;
+    letter-spacing: 0.04em !important;
+    font-size: 13px !important;
+    color: var(--n-accent) !important;
+    font-weight: 500 !important;
+}
+html.nocturne-atelier .sidebar-link span {
+    font-family: var(--n-display);
+    font-style: italic;
+    font-weight: 500 !important;
+    letter-spacing: 0.01em !important;
+    text-transform: none !important;
+    font-size: 1.05rem !important;
+}
+
+html.nocturne-atelier button.bg-blue-600,
+html.nocturne-atelier .bg-blue-600 {
+    border-radius: 999px !important;
+}
+
+html.nocturne-atelier #news-modal-content h2,
+html.nocturne-atelier #news-modal-content h3 {
+    font-family: var(--n-display);
+    font-style: italic;
+    font-weight: 500;
+}
+
+html.nocturne-atelier [id$="-news-feed"] > div {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    padding: 0 !important;
+    gap: 0 !important;
+    overflow: hidden;
+    background: var(--n-card) !important;
+    border: 1px solid var(--n-line) !important;
+    border-radius: 24px !important;
+}
+html.nocturne-atelier [id$="-news-feed"] > div > div:first-child {
+    width: 100% !important;
+    height: 148px !important;
+    border-radius: 0 !important;
+}
+html.nocturne-atelier [id$="-news-feed"] > div > div:last-child {
+    padding: 14px 16px 16px;
+}
+html.nocturne-atelier [id$="-news-feed"] h4 {
+    font-family: var(--n-display);
+    font-style: italic;
+    font-weight: 500;
+    font-size: 1.22rem !important;
+}
