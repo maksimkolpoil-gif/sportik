@@ -3766,11 +3766,10 @@
                         <div id="cat-layer-football" class="cat-layer hidden"></div>
                         <div class="sport-cats hide-scrollbar">
                             <button type="button" data-sport-btn="fb" data-pane-btn="club" class="sport-cat-btn is-on" onclick="setSportPane('fb','club')">ФК Волгодонск</button>
-                            <button type="button" data-sport-btn="fb" data-pane-btn="league" class="sport-cat-btn" onclick="setSportPane('fb','league')">Команды высшей лиги</button>
-                            <button type="button" data-sport-btn="fb" data-pane-btn="tours" class="sport-cat-btn" onclick="setSportPane('fb','tours')">Турниры высшей лиги</button>
+                            <button type="button" data-sport-btn="fb" data-pane-btn="league" class="sport-cat-btn" onclick="setSportPane('fb','league')">Высшая лига Волгодонск</button>
                             <button type="button" data-sport-btn="fb" data-pane-btn="kids" class="sport-cat-btn" onclick="setSportPane('fb','kids')">Детские клубы</button>
-                            <button type="button" data-sport-btn="fb" data-pane-btn="kidstours" class="sport-cat-btn" onclick="setSportPane('fb','kidstours')">Турниры детских клубов</button>
-                            <button type="button" data-sport-btn="fb" data-pane-btn="news" class="sport-cat-btn" onclick="setSportPane('fb','news')">Новости</button>
+                            <button type="button" data-sport-btn="fb" data-pane-btn="tours" class="sport-cat-btn" onclick="setSportPane('fb','tours')">Турниры</button>
+                            <button type="button" data-sport-btn="fb" data-pane-btn="news" class="sport-cat-btn" onclick="setSportPane('fb','news')">Новости футбола</button>
                         </div>
                         <section data-sport="fb" data-pane="club" onclick="navigateTo('fc_volgodonsk')" class="relative rounded-3xl overflow-hidden group cursor-pointer shadow-xl border border-blue-500/30 bg-slate-900 min-h-[280px] sm:min-h-[340px] flex items-end">
                             <img src="images/local/place-stadium.jpg" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-50" alt="" />
@@ -3800,11 +3799,9 @@
                             <div id="fb-kids-clubs" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-5"></div>
                         </section>
                         <section data-sport="fb" data-pane="tours" class="hidden">
-                            <h3 class="text-xl font-bold uppercase tracking-wide mb-4 flex items-center gap-2"><i data-lucide="trophy" class="w-5 h-5 text-yellow-500"></i> Турниры высшей лиги</h3>
-                            <div id="fb-tournaments-men" class="tz-posters grid-cols-1 sm:grid-cols-3"></div>
-                        </section>
-                        <section data-sport="fb" data-pane="kidstours" class="hidden">
-                            <h3 class="text-xl font-bold uppercase tracking-wide mb-4 flex items-center gap-2"><i data-lucide="trophy" class="w-5 h-5 text-yellow-500"></i> Турниры детских клубов</h3>
+                            <h3 class="text-xl font-bold uppercase tracking-wide mb-4 flex items-center gap-2"><i data-lucide="trophy" class="w-5 h-5 text-yellow-500"></i> Турниры</h3>
+                            <div id="fb-tournaments-men" class="tz-posters grid-cols-1 sm:grid-cols-3 mb-6"></div>
+                            <h4 class="text-sm font-bold uppercase tracking-widest text-slate-400 mb-3">Детские</h4>
                             <div id="fb-tournaments-kids" class="space-y-3"></div>
                         </section>
                         <section data-sport="fb" data-pane="news" class="hidden">
@@ -3838,7 +3835,7 @@
                             <button type="button" data-sport-btn="bb" data-pane-btn="league" class="sport-cat-btn tone-orange" onclick="setSportPane('bb','league')">Городская лига</button>
                             <button type="button" data-sport-btn="bb" data-pane-btn="kids" class="sport-cat-btn tone-orange" onclick="setSportPane('bb','kids')">Детские секции</button>
                             <button type="button" data-sport-btn="bb" data-pane-btn="tours" class="sport-cat-btn tone-orange" onclick="setSportPane('bb','tours')">Турниры</button>
-                            <button type="button" data-sport-btn="bb" data-pane-btn="news" class="sport-cat-btn tone-orange" onclick="setSportPane('bb','news')">Новости</button>
+                            <button type="button" data-sport-btn="bb" data-pane-btn="news" class="sport-cat-btn tone-orange" onclick="setSportPane('bb','news')">Новости баскетбола</button>
                         </div>
                         <section data-sport="bb" data-pane="club" onclick="navigateTo('bc_volgodonsk')" class="relative rounded-3xl overflow-hidden group cursor-pointer shadow-xl border border-orange-500/30 bg-slate-900 min-h-[300px] flex items-end">
                             <img src="images/local/cat-basketball.jpg" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-80 group-hover:opacity-100" />
@@ -3853,13 +3850,11 @@
                         <section data-sport="bb" data-pane="kids" class="hidden"><h3 class="text-xl font-bold uppercase tracking-wide mb-4 flex items-center gap-2"><i data-lucide="users" class="w-5 h-5 text-orange-400"></i> Детские секции</h3><div id="bb-kids-clubs" class="grid grid-cols-1 md:grid-cols-3 gap-4"></div></section>
                         <section data-sport="bb" data-pane="tours" class="hidden">
                             <h3 class="text-xl font-bold uppercase tracking-wide mb-4 flex items-center gap-2"><i data-lucide="trophy" class="w-5 h-5 text-orange-400"></i> Турниры</h3>
-                            <div class="flex gap-2 p-1.5 bg-slate-800/50 rounded-2xl border border-slate-700/50 mb-4">
-                                <button type="button" id="bb-tour-men-btn" onclick="setBbTourLane('men')" class="flex-1 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-orange-600 text-white">Мужские</button>
-                                <button type="button" id="bb-tour-women-btn" onclick="setBbTourLane('women')" class="flex-1 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-slate-400">Женские</button>
-                            </div>
-                            <div id="bb-tournaments-men" class="tz-posters grid-cols-2 lg:grid-cols-4"></div>
-                            <div id="bb-tournaments-women" class="space-y-3 hidden"></div>
-                            <div id="bb-tournaments-kids" class="hidden"></div>
+                            <div id="bb-tournaments-men" class="tz-posters grid-cols-2 lg:grid-cols-4 mb-6"></div>
+                            <h4 class="text-sm font-bold uppercase tracking-widest text-slate-400 mb-3">Женские</h4>
+                            <div id="bb-tournaments-women" class="space-y-3 mb-6"></div>
+                            <h4 class="text-sm font-bold uppercase tracking-widest text-slate-400 mb-3">Детские</h4>
+                            <div id="bb-tournaments-kids" class="space-y-3"></div>
                         </section>
                         <section data-sport="bb" data-pane="news" class="hidden">
                             <div class="flex items-center gap-3 mb-4"><div class="w-10 h-10 flex items-center justify-center border border-slate-700 rounded-lg text-slate-300 bg-slate-800/50 shrink-0"><i data-lucide="newspaper" class="w-5 h-5"></i></div><h3 class="text-xl font-bold uppercase tracking-wide">Новости баскетбола</h3></div>
@@ -3891,7 +3886,8 @@
                             <button type="button" data-sport-btn="vb" data-pane-btn="atom" class="sport-cat-btn tone-amber is-on" onclick="setSportPane('vb','atom')">ВК Атом</button>
                             <button type="button" data-sport-btn="vb" data-pane-btn="city" class="sport-cat-btn tone-amber" onclick="setSportPane('vb','city')">Городская лига</button>
                             <button type="button" data-sport-btn="vb" data-pane-btn="kids" class="sport-cat-btn tone-amber" onclick="setSportPane('vb','kids')">Детские секции</button>
-                            <button type="button" data-sport-btn="vb" data-pane-btn="news" class="sport-cat-btn tone-amber" onclick="setSportPane('vb','news')">Новости</button>
+                            <button type="button" data-sport-btn="vb" data-pane-btn="tours" class="sport-cat-btn tone-amber" onclick="setSportPane('vb','tours')">Турниры</button>
+                            <button type="button" data-sport-btn="vb" data-pane-btn="news" class="sport-cat-btn tone-amber" onclick="setSportPane('vb','news')">Новости волейбола</button>
                         </div>
                         <section id="vb-pane-atom" data-sport="vb" data-pane="atom" onclick="navigateTo('vc_volgodonsk')" class="relative rounded-3xl overflow-hidden group cursor-pointer shadow-xl border border-amber-500/30 bg-slate-900 min-h-[300px] flex items-end">
                             <img src="images/local/cat-volleyball.jpg" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-80 group-hover:opacity-100" />
@@ -3912,7 +3908,7 @@
                             <div id="vb-city-teams" class="grid grid-cols-3 gap-3"></div>
                         </section>
                         <section id="vb-pane-kids" data-sport="vb" data-pane="kids" class="hidden"><h3 class="text-xl font-bold uppercase tracking-wide mb-4 flex items-center gap-2"><i data-lucide="users" class="w-5 h-5 text-amber-400"></i> Детские секции</h3><div id="vb-kids-clubs" class="grid grid-cols-3 gap-3"></div></section>
-                        <section id="vb-pane-tours" class="hidden">
+                        <section id="vb-pane-tours" data-sport="vb" data-pane="tours" class="hidden">
                             <h3 class="text-xl font-bold uppercase tracking-wide mb-4 flex items-center gap-2"><i data-lucide="trophy" class="w-5 h-5 text-amber-400"></i> Турниры</h3>
                             <h4 id="vb-tour-h-men" class="text-sm font-bold uppercase tracking-widest text-slate-400 mb-3">Мужские</h4>
                             <div id="vb-tournaments-men" class="space-y-3 mb-6"></div>
@@ -3987,7 +3983,6 @@
                     <div class="max-w-[1000px] mx-auto px-4 sm:px-6 lg:px-8 mt-4 pb-12 pb-safe">
                         <div class="flex gap-2 sm:gap-4 border-b border-slate-800 mb-6 overflow-x-auto hide-scrollbar px-2">
                             <button onclick="setTeamTab('fc', 'about')" id="fc-btn-about" class="fc-tab-btn flex items-center gap-2 px-4 py-3 font-semibold text-sm border-b-2 whitespace-nowrap transition-colors border-blue-500 text-blue-400"><i data-lucide="info" class="w-4 h-4"></i> О клубе</button>
-                            <button onclick="setTeamTab('fc', 'roster')" id="fc-btn-roster" class="fc-tab-btn flex items-center gap-2 px-4 py-3 font-semibold text-sm border-b-2 whitespace-nowrap transition-colors border-transparent text-slate-400"><i data-lucide="users" class="w-4 h-4"></i> Состав</button>
                             <button onclick="setTeamTab('fc', 'matches')" id="fc-btn-matches" class="fc-tab-btn flex items-center gap-2 px-4 py-3 font-semibold text-sm border-b-2 whitespace-nowrap transition-colors border-transparent text-slate-400"><i data-lucide="calendar" class="w-4 h-4"></i> Матчи & Таблица</button>
                             <button onclick="setTeamTab('fc', 'club')" id="fc-btn-club" class="fc-tab-btn flex items-center gap-2 px-4 py-3 font-semibold text-sm border-b-2 whitespace-nowrap transition-colors border-transparent text-slate-400"><i data-lucide="clock" class="w-4 h-4"></i> История клуба</button>
                             <button onclick="setTeamTab('fc', 'photos')" id="fc-btn-photos" class="fc-tab-btn flex items-center gap-2 px-4 py-3 font-semibold text-sm border-b-2 whitespace-nowrap transition-colors border-transparent text-slate-400"><i data-lucide="image" class="w-4 h-4"></i> Галерея</button>
@@ -3996,7 +3991,7 @@
                             <button onclick="setTeamTab('fc', 'partners')" id="fc-btn-partners" class="fc-tab-btn flex items-center gap-2 px-4 py-3 font-semibold text-sm border-b-2 whitespace-nowrap transition-colors border-transparent text-slate-400"><i data-lucide="handshake" class="w-4 h-4"></i> Партнёры и спонсоры</button>
                         </div>
                         <div id="fc-tab-about"></div>
-                        <div id="fc-tab-roster" class="hidden"></div>
+                        <div id="fc-tab-roster" class="mt-8"></div>
                         <div id="fc-tab-matches" class="hidden"></div>
                         <div id="fc-tab-club" class="hidden"></div>
                         <div id="fc-tab-photos" class="hidden"></div>
@@ -4020,7 +4015,6 @@
                     <div class="max-w-[1000px] mx-auto px-4 sm:px-6 lg:px-8 mt-4 pb-12 pb-safe">
                         <div class="flex gap-2 sm:gap-4 border-b border-slate-800 mb-6 overflow-x-auto hide-scrollbar px-2">
                             <button onclick="setTeamTab('bc', 'about')" id="bc-btn-about" class="bc-tab-btn flex items-center gap-2 px-4 py-3 font-semibold text-sm border-b-2 whitespace-nowrap transition-colors border-orange-500 text-orange-400"><i data-lucide="info" class="w-4 h-4"></i> О клубе</button>
-                            <button onclick="setTeamTab('bc', 'roster')" id="bc-btn-roster" class="bc-tab-btn flex items-center gap-2 px-4 py-3 font-semibold text-sm border-b-2 whitespace-nowrap transition-colors border-transparent text-slate-400"><i data-lucide="users" class="w-4 h-4"></i> Состав</button>
                             <button onclick="setTeamTab('bc', 'matches')" id="bc-btn-matches" class="bc-tab-btn flex items-center gap-2 px-4 py-3 font-semibold text-sm border-b-2 whitespace-nowrap transition-colors border-transparent text-slate-400"><i data-lucide="calendar" class="w-4 h-4"></i> Матчи & Таблица</button>
                             <button onclick="setTeamTab('bc', 'club')" id="bc-btn-club" class="bc-tab-btn flex items-center gap-2 px-4 py-3 font-semibold text-sm border-b-2 whitespace-nowrap transition-colors border-transparent text-slate-400"><i data-lucide="clock" class="w-4 h-4"></i> История клуба</button>
                             <button onclick="setTeamTab('bc', 'photos')" id="bc-btn-photos" class="bc-tab-btn flex items-center gap-2 px-4 py-3 font-semibold text-sm border-b-2 whitespace-nowrap transition-colors border-transparent text-slate-400"><i data-lucide="image" class="w-4 h-4"></i> Галерея</button>
@@ -4029,7 +4023,7 @@
                             <button onclick="setTeamTab('bc', 'partners')" id="bc-btn-partners" class="bc-tab-btn flex items-center gap-2 px-4 py-3 font-semibold text-sm border-b-2 whitespace-nowrap transition-colors border-transparent text-slate-400"><i data-lucide="handshake" class="w-4 h-4"></i> Партнёры и спонсоры</button>
                         </div>
                         <div id="bc-tab-about"></div>
-                        <div id="bc-tab-roster" class="hidden"></div>
+                        <div id="bc-tab-roster" class="mt-8"></div>
                         <div id="bc-tab-matches" class="hidden"></div>
                         <div id="bc-tab-club" class="hidden"></div>
                         <div id="bc-tab-photos" class="hidden"></div>
@@ -4053,7 +4047,6 @@
                     <div class="max-w-[1000px] mx-auto px-4 sm:px-6 lg:px-8 mt-4 pb-12 pb-safe">
                         <div class="flex gap-2 sm:gap-4 border-b border-slate-800 mb-6 overflow-x-auto hide-scrollbar px-2">
                             <button onclick="setTeamTab('vc', 'about')" id="vc-btn-about" class="vc-tab-btn flex items-center gap-2 px-4 py-3 font-semibold text-sm border-b-2 whitespace-nowrap transition-colors border-amber-500 text-amber-400"><i data-lucide="info" class="w-4 h-4"></i> О клубе</button>
-                            <button onclick="setTeamTab('vc', 'roster')" id="vc-btn-roster" class="vc-tab-btn flex items-center gap-2 px-4 py-3 font-semibold text-sm border-b-2 whitespace-nowrap transition-colors border-transparent text-slate-400"><i data-lucide="users" class="w-4 h-4"></i> Состав</button>
                             <button onclick="setTeamTab('vc', 'matches')" id="vc-btn-matches" class="vc-tab-btn flex items-center gap-2 px-4 py-3 font-semibold text-sm border-b-2 whitespace-nowrap transition-colors border-transparent text-slate-400"><i data-lucide="calendar" class="w-4 h-4"></i> Матчи & Таблица</button>
                             <button onclick="setTeamTab('vc', 'club')" id="vc-btn-club" class="vc-tab-btn flex items-center gap-2 px-4 py-3 font-semibold text-sm border-b-2 whitespace-nowrap transition-colors border-transparent text-slate-400"><i data-lucide="clock" class="w-4 h-4"></i> История клуба</button>
                             <button onclick="setTeamTab('vc', 'photos')" id="vc-btn-photos" class="vc-tab-btn flex items-center gap-2 px-4 py-3 font-semibold text-sm border-b-2 whitespace-nowrap transition-colors border-transparent text-slate-400"><i data-lucide="image" class="w-4 h-4"></i> Галерея</button>
@@ -4062,7 +4055,7 @@
                             <button onclick="setTeamTab('vc', 'partners')" id="vc-btn-partners" class="vc-tab-btn flex items-center gap-2 px-4 py-3 font-semibold text-sm border-b-2 whitespace-nowrap transition-colors border-transparent text-slate-400"><i data-lucide="handshake" class="w-4 h-4"></i> Партнёры и спонсоры</button>
                         </div>
                         <div id="vc-tab-about"></div>
-                        <div id="vc-tab-roster" class="hidden"></div>
+                        <div id="vc-tab-roster" class="mt-8"></div>
                         <div id="vc-tab-matches" class="hidden"></div>
                         <div id="vc-tab-club" class="hidden"></div>
                         <div id="vc-tab-photos" class="hidden"></div>
@@ -7715,7 +7708,7 @@ return `<div ${clickable ? `onclick="openClubPlayer('${prefix}', '${p.id}')"` : 
                     return `<div class="flex items-center gap-4 p-4 hover:bg-slate-800/40 border-b border-slate-800/50 last:border-0"><div class="w-10 h-10 rounded-full overflow-hidden bg-slate-700 flex items-center justify-center shrink-0 border border-slate-600">${staffFace}</div><div><h5 class="font-bold text-slate-100">${s.name}</h5><span class="text-[10px] text-slate-400 uppercase tracking-widest">${s.pos}</span></div></div>`;
                 }).join('')
                 : `<div class="p-4 text-sm text-slate-400">Штаб в открытых источниках без портретов не дублируем.</div>`;
-            let rosterHtml = `<div class="bg-slate-800/20 border border-slate-800 rounded-2xl overflow-hidden mb-6"><h4 class="bg-slate-800/50 p-4 font-bold text-white uppercase text-sm border-b border-slate-700/50">Игроки</h4><div class="flex flex-col">${rosterRows}</div></div><div class="bg-slate-800/20 border border-slate-800 rounded-2xl overflow-hidden"><h4 class="bg-slate-800/50 p-4 font-bold text-white uppercase text-sm border-b border-slate-700/50">Тренерский штаб</h4><div class="flex flex-col">${staffRows}</div></div>`;
+            let rosterHtml = `<h3 class="text-xl sm:text-2xl font-black text-white mb-4">Состав</h3><div class="bg-slate-800/20 border border-slate-800 rounded-2xl overflow-hidden mb-6"><h4 class="bg-slate-800/50 p-4 font-bold text-white uppercase text-sm border-b border-slate-700/50">Игроки</h4><div class="flex flex-col">${rosterRows}</div></div><div class="bg-slate-800/20 border border-slate-800 rounded-2xl overflow-hidden"><h4 class="bg-slate-800/50 p-4 font-bold text-white uppercase text-sm border-b border-slate-700/50">Тренерский штаб</h4><div class="flex flex-col">${staffRows}</div></div>`;
             
             let matchesHtml = `<div class="space-y-3 mb-8">${data.matches.map(m => {
                 // ЛОГИКА ЦВЕТОВ: Зеленый - Победа, Красный - Поражение, Желтый - Ничья, Синий - Будущий матч
@@ -13112,6 +13105,10 @@ function confirmRentBooking() {
     });
     const show = document.getElementById(prefix + '-tab-' + tab);
     if (show) show.classList.remove('hidden');
+    if (tab === 'about' && (prefix === 'fc' || prefix === 'bc' || prefix === 'vc')) {
+        const roster = document.getElementById(prefix + '-tab-roster');
+        if (roster) roster.classList.remove('hidden');
+    }
 }
         
         function renderOnboardingDots() {
