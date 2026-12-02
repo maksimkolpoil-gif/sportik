@@ -579,7 +579,18 @@
         #mg-vl-cv, #mg-hp-cv { display: block; width: 100%; height: 100%; }
         .cat-layer:empty { display: none; margin: 0; padding: 0; }
         .sport-cats { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 2px; }
-        .sport-cat-btn { flex: 0 0 auto; border-radius: 999px; padding: 10px 14px; font-size: 12px; font-weight: 700; color: #94a3b8; background: rgba(30,41,59,.55); border: 1px solid rgba(51,65,85,.6); }
+        .sport-sub {
+            display: block;
+            width: 100%;
+            text-align: left;
+            padding: 10px 14px;
+            border-radius: 14px;
+            font-size: 13px;
+            font-weight: 700;
+            color: #e2e8f0;
+            background: rgba(15, 23, 42, 0.72);
+            border: 1px solid rgba(148, 163, 184, 0.28);
+        }
         .sport-cat-btn.is-on { background: #2563eb; color: #fff; border-color: transparent; }
         .sport-cat-btn.tone-orange.is-on { background: #ea580c; }
         .sport-cat-btn.tone-amber.is-on { background: #d97706; }
@@ -6843,7 +6854,7 @@ faq: [
             initCatParallax();
             
             
-            document.getElementById('sidebar-categories').innerHTML = sidebarCategories.map(cat => `<a href="#" onclick="handleCategoryClick(event, '${cat.id}')" id="nav-${cat.id}" class="sidebar-link relative flex items-center px-4 py-5 rounded-xl overflow-hidden group border border-slate-700/50 hover:border-slate-500 transition-all duration-300"><img src="${cat.image}" class="nav-img absolute inset-0 w-full h-full object-cover opacity-40 mix-blend-luminosity group-hover:opacity-60 transition-transform duration-700 group-hover:scale-110" /><div class="absolute inset-0 bg-gradient-to-r from-[#111827] via-[#111827]/80 to-transparent"></div><span class="relative z-10 text-sm font-bold text-slate-200 group-hover:text-white uppercase tracking-wide drop-shadow-lg">${cat.name}</span></a>`).join('');
+            renderSidebarCategories();
                        document.getElementById('special-categories').innerHTML = specialCategories.map(cat => `<a href="#" onclick="handleCategoryClick(event, '${cat.id}')" id="nav-${cat.id}" class="sidebar-link relative flex items-center px-4 py-4 rounded-xl overflow-hidden group border border-slate-700/50 hover:border-slate-500 transition-all duration-300"><img src="${cat.image}" class="absolute inset-0 w-full h-full object-cover opacity-40 mix-blend-luminosity group-hover:opacity-60 transition-transform duration-700 group-hover:scale-110" /><div class="absolute inset-0 bg-gradient-to-r from-[#111827] via-[#111827]/80 to-transparent"></div><span class="relative z-10 text-sm font-bold text-slate-200 group-hover:text-white uppercase tracking-wide drop-shadow-lg">${cat.name}</span></a>`).join('');
             document.getElementById('minigames-categories').innerHTML = minigamesCategories.map(cat => `<a href="#" onclick="handleCategoryClick(event, '${cat.id}')" id="nav-${cat.id}" class="sidebar-link relative flex items-center px-4 py-4 rounded-xl overflow-hidden group border border-slate-700/50 hover:border-slate-500 transition-all duration-300"><img src="${cat.image}" class="absolute inset-0 w-full h-full object-cover opacity-40 mix-blend-luminosity group-hover:opacity-60 transition-transform duration-700 group-hover:scale-110" /><div class="absolute inset-0 bg-gradient-to-r from-[#111827] via-[#111827]/80 to-transparent"></div><span class="relative z-10 text-sm font-bold text-slate-200 group-hover:text-white uppercase tracking-wide drop-shadow-lg">${cat.name}</span></a>`).join('');
                         document.getElementById('about-categories').innerHTML = `<a href="#" onclick="openAboutModal(event)" class="relative flex items-center px-4 py-4 rounded-xl overflow-hidden group border border-slate-700/50 hover:border-slate-500 transition-all duration-300"><img src="images/local/hero-home.jpg" class="absolute inset-0 w-full h-full object-cover opacity-40 mix-blend-luminosity group-hover:opacity-60 transition-transform duration-700 group-hover:scale-110" /><div class="absolute inset-0 bg-gradient-to-r from-[#111827] via-[#111827]/80 to-transparent"></div><span class="relative z-10 text-sm font-bold text-slate-200 group-hover:text-white uppercase tracking-wide drop-shadow-lg">О нас</span></a><a href="#" onclick="handleCategoryClick(event, 'sportcommittee')" id="nav-sportcommittee" class="sidebar-link relative flex items-center px-4 py-4 rounded-xl overflow-hidden group border border-slate-700/50 hover:border-slate-500 transition-all duration-300"><img src="images/local/cat-athletics.jpg" class="absolute inset-0 w-full h-full object-cover opacity-40 mix-blend-luminosity group-hover:opacity-60 transition-transform duration-700 group-hover:scale-110" /><div class="absolute inset-0 bg-gradient-to-r from-[#111827] via-[#111827]/80 to-transparent"></div><span class="relative z-10 text-sm font-bold text-slate-200 group-hover:text-white uppercase tracking-wide drop-shadow-lg">Спорткомитет</span></a>`;
@@ -13086,6 +13097,39 @@ function confirmRentBooking() {
             lucide.createIcons();
         }
 
+        function sidebarLinkHtml(cat, onclick) {
+            return `<a href="#" onclick="${onclick}" id="nav-${cat.id}" class="sidebar-link relative flex items-center px-4 py-5 rounded-xl overflow-hidden group border border-slate-700/50 hover:border-slate-500 transition-all duration-300"><img src="${cat.image}" class="nav-img absolute inset-0 w-full h-full object-cover opacity-40 mix-blend-luminosity group-hover:opacity-60 transition-transform duration-700 group-hover:scale-110" /><div class="absolute inset-0 bg-gradient-to-r from-[#111827] via-[#111827]/80 to-transparent"></div><span class="relative z-10 text-sm font-bold text-slate-200 group-hover:text-white uppercase tracking-wide drop-shadow-lg">${cat.name}</span></a>`;
+        }
+        function renderSidebarCategories() {
+            const subs = {
+                football: { sport: 'fb', view: 'football', items: [['club', 'ФК Волгодонск'], ['league', 'Высшая лига Волгодонск'], ['kids', 'Детские клубы'], ['tours', 'Турниры'], ['news', 'Новости футбола']] },
+                basketball: { sport: 'bb', view: 'basketball', items: [['club', 'БК Волгодонск'], ['league', 'Городская лига'], ['kids', 'Детские секции'], ['tours', 'Турниры'], ['news', 'Новости баскетбола']] },
+                volleyball: { sport: 'vb', view: 'volleyball', items: [['atom', 'ВК Атом'], ['city', 'Городская лига'], ['kids', 'Детские секции'], ['tours', 'Турниры'], ['news', 'Новости волейбола']] }
+            };
+            const box = document.getElementById('sidebar-categories');
+            if (!box) return;
+            box.innerHTML = sidebarCategories.map(function (cat) {
+                const pack = subs[cat.id];
+                if (!pack) return sidebarLinkHtml(cat, "handleCategoryClick(event, '" + cat.id + "')");
+                const items = pack.items.map(function (row) {
+                    return '<button type="button" class="sport-sub" onclick="openSportSub(event, \'' + pack.view + '\', \'' + pack.sport + '\', \'' + row[0] + '\')">' + row[1] + '</button>';
+                }).join('');
+                return '<div class="sport-branch">' + sidebarLinkHtml(cat, "toggleSportBranch(event, '" + cat.id + "')") + '<div id="subs-' + cat.id + '" class="hidden mt-2 ml-2 space-y-1.5">' + items + '</div></div>';
+            }).join('');
+        }
+        function toggleSportBranch(e, id) {
+            if (e) e.preventDefault();
+            const box = document.getElementById('subs-' + id);
+            if (!box) return;
+            const willOpen = box.classList.contains('hidden');
+            document.querySelectorAll('[id^="subs-"]').forEach(function (el) { el.classList.add('hidden'); });
+            if (willOpen) box.classList.remove('hidden');
+        }
+        function openSportSub(e, view, sport, pane) {
+            if (e) e.preventDefault();
+            navigateTo(view);
+            setSportPane(sport, pane);
+        }
         function handleCategoryClick(e, id) { e.preventDefault(); navigateTo(id); }
         function setTeamTab(prefix, tab) {
     const colorMap = { fc: ['border-blue-500', 'text-blue-400'], bc: ['border-orange-500', 'text-orange-400'], vc: ['border-amber-500', 'text-amber-400'], vw: ['border-rose-500', 'text-rose-400'] };
