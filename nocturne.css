@@ -867,6 +867,19 @@ html.nocturne-atelier .sidebar-link span {
     text-transform: none !important;
     font-size: 1.05rem !important;
 }
+html.nocturne-atelier .sport-sub {
+    font-family: var(--n-display);
+    font-style: italic;
+    font-weight: 500;
+    color: var(--n-ink);
+    background:
+        linear-gradient(90deg, rgba(224, 160, 112, 0.18), transparent 46%),
+        var(--n-card);
+    border-color: var(--n-line);
+    border-radius: 16px;
+}
+html.nocturne-atelier .sport-sub::before { background: var(--n-accent); }
+html.nocturne-atelier .sport-subs-in { border-left-color: rgba(224, 160, 112, 0.4); }
 
 html.nocturne-atelier button.bg-blue-600,
 html.nocturne-atelier .bg-blue-600 {
